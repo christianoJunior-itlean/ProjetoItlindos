@@ -1,0 +1,34 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #0d1b2a, #1b263b);
+  color: #e0e1dd;
+}
+
+h1 {
+  animation: fadeInDown 1s ease;
+}
+
+p {
+  animation: fadeInUp 1.2s ease;
+}
+
+.btn {
+  border-radius: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

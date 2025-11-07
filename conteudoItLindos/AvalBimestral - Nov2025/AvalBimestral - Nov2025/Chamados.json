@@ -1,0 +1,138 @@
+{
+  "chamados": [
+    {
+      "id": "iu89",
+      "titulo": "Teclado não funcional",
+      "descricao": "Teclado do meu notebook parou de funcionar após cair água nele",
+      "dataAbertura": "2025-10-30T14:38:00.000Z",
+      "dataEnceramento": "",
+      "responsavelId": "ibas",
+      "categoria": "nqy7",
+      "status": "Backlog"
+    },
+    {
+      "id": "as12",
+      "titulo": "Piso quebrado",
+      "descricao": "O piso da copa interna, perto do banheiro, esta quebrado.",
+      "dataAbertura": "2025-08-21T10:27:00.000Z",
+      "dataEnceramento": "2025-08-28T15:30:00.000Z",
+      "responsavelId": "nai1",
+      "categoria": "nas2",
+      "status": "Resolvido"
+    },
+    {
+      "id": "chmhj5mw14",
+      "titulo": "Câmera Disfuncional",
+      "descricao": "Minha câmera não funciona como deveria",
+      "categoria": "nqy7",
+      "responsavelId": "ibas",
+      "dataAbertura": "2025-11-03T13:07:13.192Z",
+      "dataEnceramento": "2025-11-03T13:21:30.030Z",
+      "status": "Resolvido"
+    },
+    {
+      "id": "chmhj62oc0",
+      "titulo": "Troca de reclado",
+      "descricao": "Trocar o teclado do notebook",
+      "categoria": "nqy7",
+      "responsavelId": "ibas",
+      "dataAbertura": "2025-11-03T13:19:29.712Z",
+      "dataEnceramento": "",
+      "status": "Cancelado"
+    },
+    {
+      "id": "chmhj6dcfe",
+      "titulo": "Programa não roda",
+      "descricao": "Validar o quão não pensante somos.",
+      "categoria": "catmhj6atm6",
+      "responsavelId": "respmhj6a0lb",
+      "dataAbertura": "2025-11-03T13:27:47.498Z",
+      "dataEnceramento": "",
+      "status": "Em andamento"
+    },
+    {
+      "id": "chmhj6rgtm",
+      "titulo": "Chamado Teste",
+      "descricao": "Testando exclusão de categoria vinculada ao chamado.",
+      "categoria": "catmhj6ppud",
+      "responsavelId": "respmhj6qw1e",
+      "dataAbertura": "2025-11-03T13:38:46.378Z",
+      "dataEnceramento": "2025-11-03T13:39:27.152Z",
+      "status": "Resolvido"
+    },
+    {
+      "id": "chmhj81wae",
+      "titulo": "Verificando Requisitos",
+      "descricao": "Verificando se todos os requisitos foram feitos.",
+      "categoria": "catmhj6ppud",
+      "responsavelId": "respmhj6qw1e",
+      "dataAbertura": "2025-11-03T14:14:52.598Z",
+      "dataEnceramento": "",
+      "status": "Backlog"
+    },
+    {
+      "id": "chmhklcm4g",
+      "titulo": "Avaliação Bimestral",
+      "descricao": "Efetuar a construção do programa chamados",
+      "categoria": "catmhkl9xwb",
+      "responsavelId": "respmhklawgm",
+      "dataAbertura": "2025-11-04T13:14:53.824Z",
+      "dataEnceramento": "2025-11-04T13:15:27.531Z",
+      "status": "Resolvido"
+    }
+  ],
+  "responsaveis": [
+    {
+      "id": "nai1",
+      "nome": "Willians Alvarenga",
+      "email": "willian.alvarenga@itlean.com.br",
+      "categoriaId": "nas2"
+    },
+    {
+      "id": "ibas",
+      "nome": "Sabrina Farias",
+      "email": "sabrina.farias@itlean.com.br",
+      "categoriaId": "nqy7"
+    },
+    {
+      "id": "respmhj6a0lb",
+      "nome": "Matheus Pinheiro",
+      "email": "matheus.pinheiro@tlean.com.br",
+      "categoriaId": "catmhj6atm6"
+    },
+    {
+      "id": "respmhj6qw1e",
+      "nome": "Testar Coisas",
+      "email": "teste@email.com",
+      "categoriaId": "catmhj6ppud"
+    },
+    {
+      "id": "respmhklawgm",
+      "nome": "Pedro Pires",
+      "email": "pedro@email.com",
+      "categoriaId": "catmhkl9xwb"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "nqy7",
+      "categoria": "Infra"
+    },
+    {
+      "id": "nas2",
+      "categoria": "Facilities"
+    },
+    {
+      "id": "catmhj6atm6",
+      "categoria": "Professor"
+    },
+    {
+      "id": "catmhj6ppud",
+      "categoria": "Teste"
+    },
+    {
+      "id": "catmhkl9xwb",
+      "categoria": "It Lindos"
+    }
+  ]
+}

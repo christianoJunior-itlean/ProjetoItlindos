@@ -1,0 +1,17 @@
+<h1>Vagas</h1>
+
+<p>
+    {{contador}}
+</p>
+
+<button type="button" (click)="add()">Adicionar</button>
+
+<div>
+    @if(nomes.length != 0){
+        <ul>
+            @for(nome of nomes; track $index){
+                <li>{{nomes}} - {{$index}}</li>
+            }
+        </ul>
+    }
+</div>
