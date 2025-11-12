@@ -1,0 +1,40 @@
+<div class="lista-departamentos">
+  <div class="header-section">
+    <h3>Lista de Departamentos</h3>
+    <button type="button" class="btn-primary" (click)="wayToForm()">➕ Adicionar Departamento</button>
+  </div>
+
+  <div class="table-container">
+    @if(departamentos().length > 0) {
+    <table>
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Local</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for(departamento of departamentos(); track $index) {
+        <tr>
+          <td><strong>{{departamento.nome}}</strong></td>
+          <td>{{departamento.local}}</td>
+          <td>
+            <div class="table-actions">
+              <button type="button" class="btn-edit" (click)="wayToFormEdit(departamento.id)" title="Editar departamento">✏️ Editar</button>
+              <button type="button" class="btn-delete" (click)="deletarDepartamento(departamento.id)" title="Deletar departamento">🗑️ Excluir</button>
+            </div>
+          </td>
+        </tr>
+        }
+      </tbody>
+    </table>
+    } @else {
+    <div class="no-data">
+      <p>Nenhum departamento cadastrado. <a routerLink="/form-departamentos/new">Clique aqui para adicionar um.</a></p>
+    </div>
+    }
+  </div>
+</div>
+
+

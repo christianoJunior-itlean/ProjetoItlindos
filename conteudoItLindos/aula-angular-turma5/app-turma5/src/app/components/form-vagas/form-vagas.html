@@ -1,0 +1,48 @@
+<h3>Formulário de Vagas</h3>
+
+<div>
+    <label for="">
+        Titulo da vaga
+        <input type="text" [(ngModel)]="tituloVaga" />
+    </label>
+     <label for="">
+        Gestor
+        <select type="text" [(ngModel)]="gestorVaga">
+            <option value="">Selecione</option>
+            @for(gestor of gestores(); track $index){
+                <option [value]="gestor.id">{{ gestor.nome }}</option>
+            }
+        </select>
+    </label> 
+    <label for="">
+        Quantidade de vagas
+        <select [(ngModel)]="quantidadeVaga">
+            <option [value]="1">1</option>
+            <option [value]="2">2</option>
+            <option [value]="3">3</option>
+            <option [value]="4">4</option>
+            <option [value]="5">5</option>
+        </select>
+    </label>
+    <label for="">
+        Motivo da vaga
+        <input type="text" [(ngModel)]="motivoVaga" >
+    </label>
+    <label for="">
+        Requisitos da vaga
+        <input type="text" [(ngModel)]="requisitosVaga" >
+    </label>
+    @if(idVaga){
+        <label for="">
+            Status da vaga
+            <select [(ngModel)]="statusVaga">
+                <option value="Pendente">Pendente</option>
+                <option value="Aprovado">Aprovado</option>
+                <option value="Reprovado">Reprovado</option>
+            </select>
+        </label>
+    }
+    <button type="button" (click)="salvarVaga()">
+        Salvar
+    </button>
+</div>

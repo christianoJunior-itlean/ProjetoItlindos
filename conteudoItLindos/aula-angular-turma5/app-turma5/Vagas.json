@@ -1,0 +1,105 @@
+{
+  "vagas": [
+    {
+      "titulo": "Desenvolvedor Front-end Angular - Pleno",
+      "motivo": "Aumento de demanda por conta de novos projetos fechados",
+      "requisitos": [
+        "3 anos de experiência com Angular CLI",
+        "Conhecimento de Observables e Rxjs",
+        "Conhecimento em requisições de API Rest",
+        "Experiência em criação de documentações"
+      ],
+      "quantidade": 5,
+      "aprovacao": "Aprovado",
+      "gestorId": "u651",
+      "dataSolicitacao": "2024-11-11T19:34:48.168Z",
+      "id": "yhu8"
+    },
+    {
+      "titulo": "Desenvolvedor Front-end Angular - Pleno",
+      "motivo": "Aumento de demanda por conta de novos projetos fechados",
+      "requisitos": [
+        "3 anos de experiência com Angular CLI",
+        "Conhecimento de Observables e Rxjs",
+        "Conhecimento em requisições de API Rest",
+        "Experiência em criação de documentações"
+      ],
+      "quantidade": "3",
+      "aprovacao": "Pendente",
+      "gestorId": "u651",
+      "dataSolicitacao": "2023-11-11T19:02:40.430Z",
+      "id": "yhu9"
+    },
+    {
+      "titulo": "It Lindos",
+      "motivo": "Se tornar Junior em tempo record para atender demandas da empresa, e melhorar de vida.",
+      "requisitos": [
+        "Ser da quebrada"
+      ],
+      "quantidade": 4,
+      "aprovacao": "Aprovado",
+      "gestorId": "1e13",
+      "dataSolicitacao": "2025-11-11T19:37:23.021Z",
+      "id": "8db2"
+    }
+  ],
+  "gestor": [
+    {
+      "id": "u651",
+      "nome": "Anderson Dias",
+      "email": "anderson.dias@itlean.com.br",
+      "cargo": "Gerente de delivery",
+      "departamentoId": "k76i"
+    },
+    {
+      "id": "j81b",
+      "nome": "Samanta Padilha",
+      "email": "samanta.padilha@itlean.com.br",
+      "cargo": "Gerente de gente e gestão",
+      "departamentoId": "i90v"
+    },
+    {
+      "id": "27cc",
+      "nome": "Pinheiro",
+      "email": "pinheiro@email.com",
+      "cargo": "Gestor",
+      "departamentoId": "f4ba"
+    },
+    {
+      "id": "28a9",
+      "nome": "Justino",
+      "email": "justino@email.com",
+      "cargo": "Gerente do Pingas",
+      "departamentoId": "6161"
+    },
+    {
+      "id": "1e13",
+      "nome": "Erick",
+      "email": "keke@email.com",
+      "cargo": "Gerente do pingas",
+      "departamentoId": "50bc"
+    }
+  ],
+  "departamento": [
+    {
+      "id": "i90v",
+      "departamento": "Gente"
+    },
+    {
+      "id": "k76i",
+      "departamento": "Operação"
+    },
+    {
+      "id": "f4ba",
+      "departamento": "Gestor"
+    },
+    {
+      "id": "6161",
+      "departamento": "Gerente do Pingue Pong"
+    },
+    {
+      "id": "50bc",
+      "departamento": "Pato do Cara"
+    }
+  ]
+}

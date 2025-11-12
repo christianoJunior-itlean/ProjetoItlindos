@@ -1,0 +1,42 @@
+<div class="lista-funcionarios">
+  <div class="header-section">
+    <h3>Lista de Funcionários</h3>
+    <button type="button" class="btn-primary" (click)="wayToForm()">➕ Adicionar Funcionário</button>
+  </div>
+
+  <div class="table-container">
+    @if(funcionarios().length > 0) {
+    <table>
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Cargo</th>
+          <th>Salário</th>
+          <th>Departamento</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for(funcionario of funcionarios(); track $index) {
+        <tr>
+          <td><strong>{{funcionario.nome}}</strong></td>
+          <td>{{funcionario.cargo}}</td>
+          <td>{{funcionario.salario | currency:'BRL'}}</td>
+          <td>{{buscaNomeDepartamento(funcionario.departamentoId)}}</td>
+          <td>
+            <div class="table-actions">
+              <button type="button" class="btn-edit" (click)="wayToFormEdit(funcionario.id)" title="Editar funcionário">✏️ Editar</button>
+              <button type="button" class="btn-delete" (click)="deletarFuncionario(funcionario.id)" title="Deletar funcionário">🗑️ Excluir</button>
+            </div>
+          </td>
+        </tr>
+        }
+      </tbody>
+    </table>
+    } @else {
+    <div class="no-data">
+      <p>Nenhum funcionário cadastrado. <a routerLink="/form-funcionarios/new">Clique aqui para adicionar um.</a></p>
+    </div>
+    }
+  </div>
+</div>

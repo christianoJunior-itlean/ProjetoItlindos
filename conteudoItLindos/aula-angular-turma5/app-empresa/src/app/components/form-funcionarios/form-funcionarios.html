@@ -1,0 +1,113 @@
+<div class="form-funcionarios">
+  <div class="form-container">
+    <h3>{{ idFuncionario ? '✏️ Editar' : '➕ Adicionar' }} Funcionário</h3>
+
+    <!-- Mensagens de Sucesso -->
+    @for(sucesso of sucessos(); track $index) {
+      <div class="alert alert-success">
+        {{ sucesso.message }}
+      </div>
+    }
+
+    <!-- Mensagens de Insucesso -->
+    @for(insucesso of insucessos(); track $index) {
+      <div class="alert alert-danger">
+        {{ insucesso.message }}
+      </div>
+    }
+
+    <!-- Exibir erros críticos -->
+    @for(erro of erros(); track $index) {
+    <div class="alert alert-error" [class.alert-field]="erro.field !== 'form'">
+      <strong>❌ Erro:</strong> {{ erro.message }}
+    </div>
+    }
+
+    <!-- Exibir avisos -->
+    @for(aviso of avisos(); track $index) {
+    <div class="alert alert-warning">
+      <strong>⚠️ Aviso:</strong> {{ aviso.message }}
+    </div>
+    }
+
+    <form>
+      <div class="form-group">
+        <label for="nome">
+          Nome
+          <span class="required">*</span>
+        </label>
+        <input
+          type="text"
+          id="nome"
+          [(ngModel)]="nome"
+          name="nome"
+          placeholder="Digite o nome completo (ex: João Silva)"
+          required
+        />
+        <small class="form-hint">Mínimo 2 palavras com 3 caracteres cada</small>
+      </div>
+
+      <div class="form-group">
+        <label for="cargo">
+          Cargo
+          <span class="required">*</span>
+        </label>
+        <input
+          type="text"
+          id="cargo"
+          [(ngModel)]="cargo"
+          name="cargo"
+          placeholder="Digite o cargo (ex: Desenvolvedor)"
+          required
+        />
+        <small class="form-hint">Mínimo 3 caracteres</small>
+      </div>
+
+      <div class="form-group">
+        <label for="salario">
+          Salário (R$)
+          <span class="required">*</span>
+        </label>
+        <input
+          type="number"
+          id="salario"
+          [(ngModel)]="salario"
+          name="salario"
+          placeholder="Digite o salário"
+          step="0.01"
+          min="0"
+          required
+        />
+        <small class="form-hint">Apenas números, mínimo R$ 1.000,00</small>
+      </div>
+
+      <div class="form-group">
+        <label for="departamento">
+          Departamento
+          <span class="required">*</span>
+        </label>
+        <select id="departamento" [(ngModel)]="departamentoId" name="departamento" required>
+          <option value="">Selecione um departamento</option>
+          @for(dpto of departamentos(); track $index) {
+          <option [value]="dpto.id">{{ dpto.nome }}</option>
+          }
+        </select>
+      </div>
+
+      <div class="form-actions">
+        <button
+          type="button"
+          class="btn-save"
+          (click)="idFuncionario ? editaFuncionario(idFuncionario) : adicionaFuncionario()"
+          [disabled]="carregando()"
+        >
+          {{ carregando() ? '⏳ Salvando...' : (idFuncionario ? '💾 Atualizar' : '➕ Adicionar') }}
+        </button>
+
+        <button type="button" class="btn-cancel" (click)="voltarParaLista()" [disabled]="carregando()">
+          ✖️ Cancelar
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

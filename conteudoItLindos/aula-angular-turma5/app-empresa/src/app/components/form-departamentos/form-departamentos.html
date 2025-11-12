@@ -1,0 +1,82 @@
+<div class="form-departamentos">
+  <div class="form-container">
+    <h3>{{ idDepartamento ? '✏️ Editar' : '➕ Adicionar' }} Departamento</h3>
+
+    <!-- Mensagens de Sucesso -->
+    @for (sucesso of sucessos(); track $index) {
+      <div class="alert alert-success">
+        {{ sucesso.message }}
+      </div>
+    }
+
+    <!-- Mensagens de Insucesso -->
+    @for (insucesso of insucessos(); track $index) {
+      <div class="alert alert-danger">
+        {{ insucesso.message }}
+      </div>
+    }
+
+    <!-- Erros Críticos -->
+    @for (erro of erros(); track $index) {
+      <div class="alert alert-error">
+        <strong>❌ Erro:</strong> {{ erro.message }}
+      </div>
+    }
+
+    <!-- Avisos -->
+    @for (aviso of avisos(); track $index) {
+      <div class="alert alert-warning">
+        <strong>⚠️ Aviso:</strong> {{ aviso.message }}
+      </div>
+    }
+
+    <form>
+      <div class="form-group">
+        <label for="nome">
+          Nome
+          <span class="required">*</span>
+        </label>
+        <input
+          type="text"
+          id="nome"
+          [(ngModel)]="nome"
+          name="nome"
+          placeholder="Digite o nome do departamento"
+          required
+        />
+        <small class="form-hint">Nome do departamento (3 a 100 caracteres)</small>
+      </div>
+
+      <div class="form-group">
+        <label for="local">
+          Local
+          <span class="required">*</span>
+        </label>
+        <input
+          type="text"
+          id="local"
+          [(ngModel)]="local"
+          name="local"
+          placeholder="Digite o local do departamento"
+          required
+        />
+        <small class="form-hint">Localização física do departamento (3 a 150 caracteres)</small>
+      </div>
+
+      <div class="form-actions">
+        <button
+          type="button"
+          class="btn-save"
+          (click)="idDepartamento ? editaDepartamento(idDepartamento) : adicionaDepartamento()"
+          [disabled]="carregando()"
+        >
+          {{ carregando() ? '⏳ Salvando...' : (idDepartamento ? '💾 Atualizar' : '➕ Adicionar') }}
+        </button>
+
+        <button type="button" class="btn-cancel" (click)="voltarParaLista()" [disabled]="carregando()">
+          ✖️ Cancelar
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

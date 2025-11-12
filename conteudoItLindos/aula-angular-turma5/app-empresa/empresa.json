@@ -1,0 +1,73 @@
+{
+  "departamentos": [
+    {
+      "id": "abc1",
+      "nome": "Tecnologia",
+      "local": "São Paulo"
+    },
+    {
+      "id": "abc2",
+      "nome": "Recursos Humanos",
+      "local": "Rio de Janeiro"
+    },
+    {
+      "id": "abc3",
+      "nome": "Financeiro",
+      "local": "Belo Horizonte"
+    },
+    {
+      "nome": "Tecnologia",
+      "local": "Remoto",
+      "id": "4062"
+    },
+    {
+      "nome": "Operação",
+      "local": "Rio de Janeiro",
+      "id": "3296"
+    }
+  ],
+  "funcionarios": [
+    {
+      "nome": "Ana Martins",
+      "cargo": "Desenvolvedora",
+      "salario": 5600,
+      "departamentoId": "abc1",
+      "id": "xyz1"
+    },
+    {
+      "id": "xyz2",
+      "nome": "Bruno Souza",
+      "cargo": "Analista de RH",
+      "salario": 4200,
+      "departamentoId": "abc2"
+    },
+    {
+      "nome": "Clara Lima",
+      "cargo": "Contadora",
+      "salario": 5000,
+      "departamentoId": "abc1",
+      "id": "xyz3"
+    },
+    {
+      "id": "xyz4",
+      "nome": "Diego Ferreira",
+      "cargo": "Tech Lead",
+      "salario": 8500,
+      "departamentoId": "abc1"
+    },
+    {
+      "nome": "Christiano Junior",
+      "cargo": "Desenvolvedor de Prompt",
+      "salario": 5000,
+      "departamentoId": "abc1",
+      "id": "c0cf"
+    },
+    {
+      "id": "2990",
+      "nome": "Ana Martins",
+      "cargo": "Desenvolvedora",
+      "salario": 6000,
+      "departamentoId": "4062"
+    }
+  ]
+}

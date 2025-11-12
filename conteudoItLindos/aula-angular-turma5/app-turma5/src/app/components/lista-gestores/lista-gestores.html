@@ -1,0 +1,57 @@
+<h3>
+    Tabela de Gestores
+</h3>
+<div>
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Cargo</th>
+                <th>Departamento</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @for(gestor of gestores(); track $index){
+            <tr>
+                <td>{{ gestor.nome }}</td>
+                <td>{{ gestor.email }}</td>
+                <td>{{ gestor.cargo }}</td>
+                <td>{{ buscaDpto(gestor.departamentoId) }}</td>
+                <td>
+                    <button type="button" (click)="deletarGestor(gestor.id)">
+                        Deletar
+                    </button>
+                </td>
+            </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<div>
+    <h3>Criar Gestor</h3>
+    <label for="">
+        Nome do novo gestor
+        <input type="text" [(ngModel)]="nomeGestor" />
+    </label>
+     <label for="">
+        Email do novo gestor
+        <input type="text" [(ngModel)]="emailGestor" />
+    </label> <label for="">
+        Cargo do novo gestor
+        <input type="text" [(ngModel)]="cargoGestor" />
+    </label> <label for="">
+        Departamento
+        <select type="text" [(ngModel)]="departamentoId">
+            <option value="">Selecione</option>
+            @for(dpto of dptos(); track $index){
+                <option value="{{ dpto.id }}">{{ dpto.departamento }}</option>
+            }
+        </select>
+    </label>
+    <button type="button" (click)="criarGestor()">
+        Criar
+    </button>
+</div>
